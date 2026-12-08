@@ -64,9 +64,9 @@ export default function Intro() {
         animate={{ opacity: 1, y: 0 }}
       >
         <span className="font-bold">Olá, me chamo Fabiano.</span> Sou{" "}
-        <span className="font-bold">desenvolvedor front-end</span> e construo
-        interfaces com{" "}
-        <span className="underline">React, TypeScript e Next.js</span>, como o
+        <span className="font-bold">desenvolvedor full stack</span> e construo
+        aplicações web com{" "}
+        <span className="underline">React, Node.js, TypeScript e Next.js</span>, como o
         site do campeonato <span className="font-bold">CFLOL</span>, que está
         no ar.
       </motion.h1>

@@ -51,10 +51,10 @@ export const experiencesData = [
     date: "2018 – 2023",
   },
   {
-    title: "Desenvolvedor front-end · Projetos pessoais",
+    title: "Desenvolvedor full stack · Projetos pessoais",
     location: "Autônomo",
     description:
-      "Apps web com React, TypeScript e Material UI, testes E2E com Playwright, APIs REST em Node.js e scripts em Python.",
+      "APIs REST em Node.js e TypeScript com Prisma e JWT em cookies HttpOnly, usadas por apps React com Material UI. Testes E2E com Playwright e scripts de automação em Python.",
     icon: React.createElement(CgWorkAlt),
     date: "jan. 2024 – mai. 2025",
   },
@@ -70,14 +70,14 @@ export const experiencesData = [
     title: "Estagiário front-end",
     location: "Norus · remoto",
     description:
-      "382 PRs integrados em 9 repositórios, com CI (lint, testes e build) em todos. Criei cerca de 140 componentes React e escrevi 72 testes E2E em Playwright, em 38 sprints Scrum. Também ajudei o back-end em .NET/C# quando a entrega precisava.",
+      "382 PRs integrados em 9 repositórios, com CI (lint, testes e build) em todos. Criei cerca de 140 componentes React e escrevi 72 testes E2E em Playwright, em 38 sprints Scrum. No back-end, atuei numa API REST em produção com PostgreSQL, SQL Server e NoSQL, e no deploy em dev na Azure com docker-compose.",
     icon: React.createElement(CgWorkAlt),
     date: "jun. 2025 – dez. 2026",
   },
   {
     title: "Pós-graduação em Desenvolvimento Full Stack",
     location: "PUC Minas",
-    description: "Em andamento, com conclusão prevista para dezembro de 2026.",
+    description: "Concluída em dezembro de 2026.",
     icon: React.createElement(LuGraduationCap),
     date: "mai. 2025 – dez. 2026",
   },

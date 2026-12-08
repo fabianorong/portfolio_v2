@@ -43,7 +43,7 @@ export default function About() {
         publicar. O design me ajuda a entregar telas acessíveis e fiéis ao
         layout. Procuro uma{" "}
         <span className="underline">
-          vaga de desenvolvedor front-end júnior
+          vaga de desenvolvedor full stack júnior
         </span>
         , remota ou em Florianópolis.
       </p>
