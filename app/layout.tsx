@@ -8,8 +8,8 @@ import { Toaster } from "react-hot-toast";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Fabiano Rong | Desenvolvedor Front-end",
-  description: "Portfolio de Fabiano Rong, desenvolvedor front-end focado em React, TypeScript e Next.js.",
+  title: "Fabiano Rong | Desenvolvedor Full Stack",
+  description: "Portfolio de Fabiano Rong, desenvolvedor full stack focado em React, Node.js, TypeScript e Next.js.",
 };
 
 export default function RootLayout({
